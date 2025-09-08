@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    h1{
+        color:rgb(125, 5, 5);
+        padding-top: 2em;
+        padding-left: 17em;
+       
+    }
+    p{
+        color:black;
+        font-size: medium;
+        line-height: 1.5em;
+        padding-left: 2em;
+        padding-right: 2em;
+    }
+   
+}
+.landing{
+    background-image:url(./fabrics.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    
+}
+
